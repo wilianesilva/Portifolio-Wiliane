@@ -24,7 +24,11 @@ Tenho como objetivo evoluir constantemente minhas habilidades técnicas e contri
 
 ## 📂 Projetos
 
-Em breve adicionarei aqui meus projetos práticos desenvolvidos durante minha jornada em ADS.
+### 🐍 Controle Financeiro em Python
+Sistema de controle financeiro via terminal com cadastro de receitas e despesas, cálculo de saldo e tratamento de erros utilizando try/except.
+
+🔗 [Ver projeto](https://github.com/Wilianesilva/controle-financeiro-python)
+
 
 ---
 
