@@ -1,13 +1,13 @@
 # 👩‍💻 Wiliane Silva
 
-🎓 Estudante de Análise e Desenvolvimento de Sistemas   
-📍 Brasil  
+🎓Formada em Análise e Desenvolvimento de Sistemas   
+📍Hortolândia - Brasil  
 
 ---
 
 ## 🚀 Sobre mim
 
-Sou estudante de ADS em fase de conclusão, com interesse em desenvolvimento de sistemas e soluções práticas para problemas reais.
+Graduada em análise e desenvolvimento de sistemas, com interesse em desenvolvimento e soluções práticas para problemas reais.
 
 Busco oportunidades como estagiária, desenvolvedora júnior ou projetos freelancer, onde eu possa aplicar meus conhecimentos em lógica de programação, 
 Tenho como objetivo evoluir constantemente minhas habilidades técnicas e contribuir com soluções simples, eficientes e bem estruturadas.
